@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/akakarga-online.gif" alt="Akakarga Online cyber-economic identity signal with scrolling systems, capital, and decision-intelligence messages" width="100%" />
+  <img src="./assets/akakarga-online-v2.gif" alt="Akakarga Online cyber-economic identity signal with scrolling systems, capital, and decision-intelligence messages" width="100%" />
 </p>
 
 ---
