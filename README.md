@@ -26,6 +26,14 @@ I build data-led products at the intersection of **financial thinking**, **appli
 
 I care less about pretending uncertainty can be eliminated and more about making it useful: clarifying trade-offs, pricing risk, and turning noisy inputs into disciplined decisions.
 
+<p align="center">
+  <img src="./assets/capital-signal.gif" alt="A conceptual capital signal with candlestick forms, macroeconomic cycles, and flowing market trajectories" width="100%" />
+</p>
+
+<p align="center">
+  <sub>CAPITAL SIGNAL · CONCEPTUAL VISUAL — NOT LIVE MARKET DATA</sub>
+</p>
+
 ### Current coordinates
 
 `FINTECH` · `APPLIED AI` · `DECISION SYSTEMS` · `ECONOMIC DESIGN` · `PRODUCT ENGINEERING`
