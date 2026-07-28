@@ -16,6 +16,10 @@
   <a href="https://www.linkedin.com/in/gokhandem1r/">LinkedIn</a>
 </p>
 
+<p align="center">
+  <img src="./assets/akakarga-online.gif" alt="Akakarga Online cyber-economic identity signal with scrolling systems, capital, and decision-intelligence messages" width="100%" />
+</p>
+
 ---
 
 ### A working thesis
@@ -54,12 +58,12 @@ I care less about pretending uncertainty can be eliminated and more about making
 **04 — Incentives shape systems before code does.**<br>
 **05 — Build for the long horizon.**
 
-### Instruments
+### Operator stack
 
 `TypeScript` / `Python` / `React` / `FastAPI` / `Applied ML`
 
 ---
 
 <p align="center">
-  <sub>THE LONG VIEW · BUILD WITH DISCIPLINE</sub>
+  <sub>AKAKARGA ONLINE · THE LONG VIEW · BUILD WITH DISCIPLINE</sub>
 </p>
