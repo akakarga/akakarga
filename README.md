@@ -2,7 +2,11 @@
   <img src="./assets/capital-constellation.png" alt="An abstract black crow observing a luminous horizon of capital-flow curves and economic constellations" width="100%" />
 </p>
 
-<h1 align="center">Gökhan Demir · akakarga</h1>
+<h1 align="center">AKAKARGA</h1>
+
+<p align="center">
+  <code>GÖKHAN DEMIR // ECONOMIC INTELLIGENCE // APPLIED SYSTEMS</code>
+</p>
 
 <p align="center">
   <strong>Systems, incentives, capital — and the products that connect them.</strong>
@@ -22,7 +26,7 @@
 
 ---
 
-### A working thesis
+### 00 / Operating thesis
 
 I build data-led products at the intersection of **financial thinking**, **applied AI**, and **product engineering**.
 
@@ -38,19 +42,41 @@ I care less about pretending uncertainty can be eliminated and more about making
   <sub>CAPITAL SIGNAL · CONCEPTUAL VISUAL — NOT LIVE MARKET DATA</sub>
 </p>
 
-### Current coordinates
+### 01 / Signal coordinates
 
-`FINTECH` · `APPLIED AI` · `DECISION SYSTEMS` · `ECONOMIC DESIGN` · `PRODUCT ENGINEERING`
+<p align="center">
+  <code>FINTECH</code> · <code>APPLIED AI</code> · <code>DECISION SYSTEMS</code><br>
+  <code>ECONOMIC DESIGN</code> · <code>PRODUCT ENGINEERING</code>
+</p>
 
-### Selected systems
+### 02 / Selected systems
 
-|  | System | Mandate |
-|:--|:--|:--|
-| **01** | [AgriScore FinTech](https://github.com/sadikgolpekk/AgriScoreFinTech) | AI-assisted agricultural risk scoring and financial decision support. |
-| **02** | [Pinti](https://github.com/akakarga/pinti) | Financial control and decision support for e-commerce sellers. |
-| **03** | [Telco Churn Intelligence](https://github.com/akakarga/telco-customer-churn-prediction-team23-yztap2p) | An end-to-end churn prediction system with an ML pipeline, API, dashboard, and Docker support. |
+#### 01 / [AgriScore FinTech](https://github.com/sadikgolpekk/AgriScoreFinTech)
 
-### Operating principles
+`AGRICULTURAL RISK · FINANCIAL DECISION SUPPORT`
+
+AI-assisted agricultural risk scoring and financial decision support.
+
+#### 02 / [Pinti](https://github.com/akakarga/pinti)
+
+`FINANCIAL CONTROL · E-COMMERCE INTELLIGENCE`
+
+Financial control and decision support for e-commerce sellers.
+
+#### 03 / [Telco Churn Intelligence](https://github.com/akakarga/telco-customer-churn-prediction-team23-yztap2p)
+
+`PREDICTIVE SYSTEMS · CUSTOMER ECONOMICS`
+
+An end-to-end churn prediction system with an ML pipeline, API, dashboard, and Docker support.
+
+### 03 / Research radar
+
+`RISK SYSTEMS` — pricing uncertainty and making exposure legible.<br>
+`ECONOMIC DESIGN` — understanding how incentives shape behavior and allocation.<br>
+`APPLIED INTELLIGENCE` — building AI-assisted systems that sharpen human judgment.<br>
+`MARKET SIGNALS` — turning noisy information into disciplined decisions.
+
+### 04 / Operator doctrine
 
 **01 — Clarity compounds.**<br>
 **02 — Risk belongs in the model, not in the footnotes.**<br>
@@ -58,12 +84,14 @@ I care less about pretending uncertainty can be eliminated and more about making
 **04 — Incentives shape systems before code does.**<br>
 **05 — Build for the long horizon.**
 
-### Operator stack
+### 05 / Operator stack
 
-`TypeScript` / `Python` / `React` / `FastAPI` / `Applied ML`
+`LANGUAGES` — TypeScript / Python<br>
+`INTERFACES` — React / FastAPI<br>
+`INTELLIGENCE` — Applied ML / Decision systems
 
 ---
 
 <p align="center">
-  <sub>AKAKARGA ONLINE · THE LONG VIEW · BUILD WITH DISCIPLINE</sub>
+  <sub>END OF TRANSMISSION // AKAKARGA ONLINE // THE LONG VIEW</sub>
 </p>
