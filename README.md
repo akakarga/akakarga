@@ -17,11 +17,21 @@
 </p>
 
 <p align="center">
+  <strong>ECONOMIC THINKING, ENGINEERED INTO DECISIONS.</strong><br />
+  <sub>Capital · Risk · Incentives · Applied intelligence</sub>
+</p>
+
+<p align="center">
   <img src="./assets/capital-signal.gif" alt="Conceptual market signal with candlesticks, macroeconomic cycles, and capital flows" width="100%" />
 </p>
 
 <p align="center">
-  <sub>MARKETS ARE INFORMATION SYSTEMS · CONCEPTUAL SIGNAL — NO LIVE MARKET DATA</sub>
+  <sub>CONCEPTUAL SIGNAL // NO LIVE MARKET DATA</sub>
+</p>
+
+<p align="center">
+  <strong>MARKETS ARE INFORMATION SYSTEMS.</strong><br />
+  <sub>Products are incentive systems. Good engineering makes both legible.</sub>
 </p>
 
 <p align="center">
