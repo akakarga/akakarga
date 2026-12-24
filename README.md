@@ -38,6 +38,7 @@
 | **[Pinti](https://github.com/akakarga/pinti)** | E-commerce seller financial control center — net profit, ad margin, return loss, settlement reconciliation & campaign simulation | `TypeScript` · `React 19` · `Vite 8` · `Express 5` · `Zod` | [Repo](https://github.com/akakarga/pinti) |
 | **[Telco Churn Intelligence](https://github.com/akakarga/telco-customer-churn-prediction-team23-yztap2p)** | End-to-end customer churn prediction pipeline with EDA/leakage analysis, REST API, interactive dashboard, tests & containerization | `Python` · `Scikit-Learn` · `FastAPI` · `Streamlit` · `Docker` | [Repo](https://github.com/akakarga/telco-customer-churn-prediction-team23-yztap2p) |
 | **[Karga's Workflow](https://github.com/akakarga/Karga-s-Workflow)** | Public overview of my evidence-based research, verification, and AI engineering continuity framework *(overview only; source bundle private)* | `Engineering Discipline` · `Verification` | [Overview](https://github.com/akakarga/Karga-s-Workflow) |
+| **[Apex Dijital Ajans](https://github.com/akakarga/apex-dijital-ajans)** | Official web app of a multi-disciplinary digital agency (Hatay, serving all of Türkiye) — service catalog, business-systems pages, inquiry flow; deployed via GitHub Actions | `TypeScript` · `React 19` · `GitHub Pages` | [Live Site](https://akakarga.github.io/apex-dijital-ajans/) · [Repo](https://github.com/akakarga/apex-dijital-ajans) |
 
 ---
 
@@ -53,6 +54,7 @@
 | **Turkish FinBot** | Multi-agent market analysis and risk-gated quantitative research & paper/testnet execution workspace — dialectical analyst/debate architecture, strict kill-switch and execution safety locks | `Python` · `FastAPI` · `DuckDB` · `Quantitative Finance` |
 | **Öğrenceasy** | Local campus & city student event discovery and budget/group planner — explicit unknown-price separation (never treats missing prices as free), `.ics` calendar export, **190 automated tests** | `TypeScript` · `React 19` · `Vite 8` · `Tesseract` · `PDF.js` |
 | **Sortiva AI** | Local-first desktop file organization assistant designed for offline privacy | `Rust` · `Tauri` · `React` · `TypeScript` |
+| **GÖKKUBBE** | Educational pan/tilt ToF scanning radar and area-monitoring rig — learns the room, flags new objects, locks onto targets; custom firmware, zero-dependency Web Serial control panel, documented serial protocol *(hardware tested on bench, USB-powered)* | `C++ (Arduino)` · `VL53L0X` · `Web Serial` · `HTML/JS Canvas` |
 
 ---
 
